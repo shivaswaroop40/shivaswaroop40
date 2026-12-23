@@ -21,5 +21,5 @@ I like checking whether the thing everyone assumes is safe actually is. Kubernet
 
 - **[netpol-readiness](https://github.com/shivaswaroop40/netpol-readiness)** shows what a generated NetworkPolicy would break before you turn it on.
 - **[containerImages](https://github.com/shivaswaroop40/containerImages)** builds, scans, signs and attests images, and the cluster refuses the rest.
-- I write hands-on Kubernetes labs for [iximiuz Labs](https://labs.iximiuz.com/a/shiva-swaroop) and co-organize [Cloud Native Stockholm](https://community.cncf.io/cloud-native-stockholm/).
+- I write hands-on Kubernetes labs for [iximiuz Labs](https://labs.iximiuz.com/a/shiva-swaroop) and co-organize [Cloud Native Stockholm](https://community.cncf.io/cloud-native-stockholm/) and [AAIF Stockholm](https://aaif.io).
 
