@@ -8,6 +8,7 @@
 <p align="center">
   <samp>
     <a href="https://shivu.io">shivu.io</a> .
+    <a href="https://netpol.fyi">netpol.fyi</a> .
     <a href="https://labs.iximiuz.com/a/shiva-swaroop">labs</a> .
     <a href="https://shivu.io/talks/safe-to-turn-on/">latest talk</a> .
     <a href="https://shivu.io/sift/">sift</a> .
